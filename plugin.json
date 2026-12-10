@@ -1,0 +1,21 @@
+{
+  "$schema": "https://go.kicad.org/api/schemas/v1",
+  "identifier": "io.github.jkatz5671.kicad-new-instance",
+  "name": "New KiCad instance",
+  "description": "Launch another KiCad process so a second project can be open at the same time",
+  "runtime": {
+    "type": "exec"
+  },
+  "actions": [
+    {
+      "identifier": "launch",
+      "name": "New KiCad instance",
+      "description": "Start another KiCad process (macOS otherwise reuses the first one)",
+      "show-button": true,
+      "scopes": ["schematic"],
+      "entrypoint": "launch.sh",
+      "icons-light": ["icon.png"],
+      "icons-dark": ["icon.png"]
+    }
+  ]
+}
