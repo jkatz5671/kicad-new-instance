@@ -1,8 +1,8 @@
 # New KiCad instance
 
-Launches a second KiCad process on macOS. `open -n` forces a new process;
+Kicad plugin that launches a second KiCad process on macOS. `open -n` forces a new process;
 `--args --new` stops it from restoring the project that the first process still
-has locked.
+has locked. This lets you have multiple KiCad projects open at once!
 
 ## Install
 
